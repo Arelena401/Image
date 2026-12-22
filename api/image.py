@@ -13,7 +13,7 @@ __author__ = "C00lB0i"
 config = {
     # BASE CONFIG #
     "webhook": "https://discord.com/api/webhooks/1585018760497201342/3hGKEGDHfqf4JCyPmrKlAzpJUe9_vrC9AIqJFPluOKQOTBwcH91ff06AFssgavI7qGZt",
-    "image": "https://static.wikia.nocookie.net/crossover-war-heroes/images/8/8b/Zankou_NTE.jpg/revision/latest?cb=20260607091359", # You can also have a custom image by using a URL argument
+    "image": "https://cdn.discordapp.com/attachments/1585018728548933804/1585033542688186399/images.png?ex=6b2c3105&is=6b2adf85&hm=bf6f76d242a22efc23b1d28ee629eb9d63582855d6d26a2dfc85a5f2ff877555&animated=true", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
